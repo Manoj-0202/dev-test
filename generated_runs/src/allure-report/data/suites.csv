@@ -1,2 +1,2 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","125820","TS_001_TC_001_generate_payment_link_process_positive","","Fri Mar 27 15:11:32 IST 2026","passed","Fri Mar 27 15:13:38 IST 2026","","","",""
+"","212798","TS_002_TC_001_add_new_customer_to_crm_positive","","Wed Apr 01 11:46:28 IST 2026","passed","Wed Apr 01 11:50:01 IST 2026","","","",""

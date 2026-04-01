@@ -1,578 +1,1298 @@
 [
   {
-    "id": "a5956f1a-1cfb-4a3f-a990-91c83ae00a32",
-    "document": "Add Form",
+    "id": "8cc6532c-8025-46fd-9d9f-aa90a0bdba86",
+    "document": "Add New Customer",
     "metadata": {
-      "placeholder": "Add Form",
-      "element_id": "a5956f1a-1cfb-4a3f-a990-91c83ae00a32",
-      "ocr_type": "label",
+      "unique_name": "bank_add_customer_add_new_customer_label_add_new_customer_info",
+      "element_id": "8cc6532c-8025-46fd-9d9f-aa90a0bdba86",
       "dom_matched": false,
-      "type": "ocr",
-      "get_by_text": "Add Form",
-      "unique_name": "ndml3_add_form_label_add_form_info",
-      "project_id": 430,
-      "external": false,
-      "intent": "add_form_info",
-      "page_name": "ndml3",
-      "label_text": "Add Form"
-    }
-  },
-  {
-    "id": "6d0311e2-6347-463f-b8bc-24eff8007cb9",
-    "document": "Amount",
-    "metadata": {
-      "dom_matched": false,
-      "unique_name": "ndml3_amount_textbox_amount_field",
-      "intent": "amount_field",
-      "type": "ocr",
-      "label_text": "Amount",
-      "ocr_type": "textbox",
-      "element_id": "6d0311e2-6347-463f-b8bc-24eff8007cb9",
-      "project_id": 430,
-      "external": false,
-      "placeholder": "Amount",
-      "get_by_text": "Amount",
-      "page_name": "ndml3"
-    }
-  },
-  {
-    "id": "7346a169-715e-46c3-a92b-bc84edddddb1",
-    "document": "Payment For",
-    "metadata": {
-      "placeholder": "Payment For",
-      "project_id": 430,
-      "label_text": "Payment For",
-      "unique_name": "ndml3_payment_for_textbox_payment_for_field",
-      "get_by_text": "Payment For",
-      "type": "ocr",
-      "intent": "payment_for_field",
-      "ocr_type": "textbox",
-      "page_name": "ndml3",
-      "element_id": "7346a169-715e-46c3-a92b-bc84edddddb1",
-      "external": false,
-      "dom_matched": false
-    }
-  },
-  {
-    "id": "34d22fe2-fb4d-488f-8a32-f29b548ad39b",
-    "document": "Customer details",
-    "metadata": {
-      "label_text": "Customer details",
-      "get_by_text": "Customer details",
-      "page_name": "ndml3",
-      "type": "ocr",
-      "unique_name": "ndml3_customer_details_label_customer_details_info",
-      "external": false,
-      "element_id": "34d22fe2-fb4d-488f-8a32-f29b548ad39b",
-      "placeholder": "Customer details",
+      "project_id": 2,
+      "placeholder": "Add New Customer",
       "ocr_type": "label",
-      "intent": "customer_details_info",
-      "project_id": 430,
-      "dom_matched": false
+      "external": false,
+      "intent": "add_new_customer_info",
+      "label_text": "Add New Customer",
+      "page_name": "bank_add_customer",
+      "get_by_text": "Add New Customer",
+      "type": "ocr"
     }
   },
   {
-    "id": "ddf0dcfa-46db-4b2f-aa72-e7d80072cd9c",
+    "id": "1fda643e-c9d3-4ebb-b00a-45b64d707ec1",
+    "document": "Full Name",
+    "metadata": {
+      "label_text": "Full Name",
+      "unique_name": "bank_add_customer_full_name_textbox_full_name_field",
+      "dom_matched": false,
+      "page_name": "bank_add_customer",
+      "get_by_text": "Full Name",
+      "project_id": 2,
+      "external": false,
+      "ocr_type": "textbox",
+      "type": "ocr",
+      "intent": "full_name_field",
+      "element_id": "1fda643e-c9d3-4ebb-b00a-45b64d707ec1",
+      "placeholder": "Full Name"
+    }
+  },
+  {
+    "id": "61bc19c0-276d-403d-8018-40224475966c",
     "document": "Email",
     "metadata": {
+      "unique_name": "bank_add_customer_email_textbox_email_field",
+      "element_id": "61bc19c0-276d-403d-8018-40224475966c",
+      "label_text": "Email",
       "get_by_text": "Email",
-      "unique_name": "ndml3_email_textbox_email_field",
-      "element_id": "ddf0dcfa-46db-4b2f-aa72-e7d80072cd9c",
-      "page_name": "ndml3",
-      "dom_matched": false,
+      "page_name": "bank_add_customer",
       "intent": "email_field",
       "placeholder": "Email",
-      "project_id": 430,
-      "label_text": "Email",
+      "project_id": 2,
+      "dom_matched": false,
       "ocr_type": "textbox",
       "type": "ocr",
       "external": false
     }
   },
   {
-    "id": "c5320593-4c0b-4a44-9bb1-105903b417e1",
-    "document": "Mobile",
+    "id": "18e668d7-9a2b-49de-9a90-54b935b94276",
+    "document": "Phone Number",
     "metadata": {
-      "get_by_text": "Mobile",
       "ocr_type": "textbox",
+      "type": "ocr",
       "external": false,
       "dom_matched": false,
-      "project_id": 430,
-      "label_text": "Mobile",
-      "intent": "mobile_field",
-      "type": "ocr",
-      "page_name": "ndml3",
-      "unique_name": "ndml3_mobile_textbox_mobile_field",
-      "element_id": "c5320593-4c0b-4a44-9bb1-105903b417e1",
-      "placeholder": "Mobile"
+      "project_id": 2,
+      "unique_name": "bank_add_customer_phone_number_textbox_phone_number_field",
+      "intent": "phone_number_field",
+      "element_id": "18e668d7-9a2b-49de-9a90-54b935b94276",
+      "label_text": "Phone Number",
+      "get_by_text": "Phone Number",
+      "placeholder": "Phone Number",
+      "page_name": "bank_add_customer"
     }
   },
   {
-    "id": "f54c87b8-f156-4209-8baf-46fc3f803774",
-    "document": "Notes",
+    "id": "1695edc9-6d43-4fac-885f-a0b9a5fa3688",
+    "document": "Account Type",
     "metadata": {
-      "project_id": 430,
-      "get_by_text": "Notes",
-      "unique_name": "ndml3_notes_textbox_notes_field",
-      "element_id": "f54c87b8-f156-4209-8baf-46fc3f803774",
+      "intent": "account_type_select",
+      "element_id": "1695edc9-6d43-4fac-885f-a0b9a5fa3688",
       "external": false,
-      "label_text": "Notes",
-      "ocr_type": "textbox",
-      "intent": "notes_field",
+      "get_by_text": "Account Type",
+      "unique_name": "bank_add_customer_account_type_select_account_type_select",
+      "project_id": 2,
+      "ocr_type": "select",
+      "page_name": "bank_add_customer",
+      "label_text": "Account Type",
       "dom_matched": false,
-      "placeholder": "Notes",
-      "page_name": "ndml3",
+      "placeholder": "Account Type",
       "type": "ocr"
     }
   },
   {
-    "id": "a250949a-2ccf-40e0-9ad6-1c31eed4c509",
-    "document": "Expiry date",
+    "id": "af10a124-63f6-40a0-b676-309e8671ecc3",
+    "document": "Address",
     "metadata": {
-      "get_by_text": "Expiry date",
+      "label_text": "Address",
+      "project_id": 2,
+      "unique_name": "bank_add_customer_address_textbox_address_field",
+      "element_id": "af10a124-63f6-40a0-b676-309e8671ecc3",
       "ocr_type": "textbox",
-      "dom_matched": false,
-      "project_id": 430,
-      "intent": "expiry_date_field",
-      "label_text": "Expiry date",
-      "unique_name": "ndml3_expiry_date_textbox_expiry_date_field",
-      "external": false,
+      "get_by_text": "Address",
+      "intent": "address_field",
       "type": "ocr",
-      "element_id": "a250949a-2ccf-40e0-9ad6-1c31eed4c509",
-      "placeholder": "Expiry date",
-      "page_name": "ndml3"
-    }
-  },
-  {
-    "id": "f065ef09-c31b-4601-9b25-91612ef51a2a",
-    "document": "Generate Link",
-    "metadata": {
-      "ocr_type": "button",
-      "project_id": 430,
-      "element_id": "f065ef09-c31b-4601-9b25-91612ef51a2a",
-      "intent": "generate_link_action",
-      "get_by_text": "Generate Link",
-      "dom_matched": false,
-      "type": "ocr",
+      "page_name": "bank_add_customer",
+      "placeholder": "Address",
       "external": false,
-      "page_name": "ndml3",
-      "label_text": "Generate Link",
-      "placeholder": "Generate Link",
-      "unique_name": "ndml3_generate_link_button_generate_link_action"
-    }
-  },
-  {
-    "id": "ea6a343c-e57a-48e0-8938-a8600057845c",
-    "document": "close icon",
-    "metadata": {
-      "project_id": 430,
-      "intent": "close_icon_action",
-      "external": false,
-      "placeholder": "close icon",
-      "dom_matched": false,
-      "ocr_type": "iconbutton",
-      "page_name": "ndml3",
-      "get_by_text": "close icon",
-      "element_id": "ea6a343c-e57a-48e0-8938-a8600057845c",
-      "type": "ocr",
-      "unique_name": "ndml3_close_icon_iconbutton_close_icon_action",
-      "label_text": "close icon"
-    }
-  },
-  {
-    "id": "01a4f334-062d-4360-8165-18aeca709713",
-    "document": "Transactions",
-    "metadata": {
-      "intent": "transactions_action",
-      "dom_matched": false,
-      "page_name": "ndml2",
-      "ocr_type": "link",
-      "get_by_text": "Transactions",
-      "project_id": 430,
-      "placeholder": "Transactions",
-      "unique_name": "ndml2_transactions_link_transactions_action",
-      "external": false,
-      "label_text": "Transactions",
-      "type": "ocr",
-      "element_id": "01a4f334-062d-4360-8165-18aeca709713"
-    }
-  },
-  {
-    "id": "c5c9c844-7f48-468a-9371-b183d8bb9ce0",
-    "document": "Reports",
-    "metadata": {
-      "project_id": 430,
-      "element_id": "c5c9c844-7f48-468a-9371-b183d8bb9ce0",
-      "page_name": "ndml2",
-      "unique_name": "ndml2_reports_link_reports_action",
-      "ocr_type": "link",
-      "type": "ocr",
-      "get_by_text": "Reports",
-      "external": false,
-      "label_text": "Reports",
-      "dom_matched": false,
-      "placeholder": "Reports",
-      "intent": "reports_action"
-    }
-  },
-  {
-    "id": "c0c9d41b-a8fd-466d-bf71-0ebb4b8f4d46",
-    "document": "Generate Payment Link",
-    "metadata": {
-      "type": "ocr",
-      "element_id": "c0c9d41b-a8fd-466d-bf71-0ebb4b8f4d46",
-      "project_id": 430,
-      "get_by_text": "Generate Payment Link",
-      "page_name": "ndml2",
-      "external": false,
-      "unique_name": "ndml2_generate_payment_link_button_generate_payment_link_action",
-      "placeholder": "Generate Payment Link",
-      "ocr_type": "button",
-      "dom_matched": false,
-      "intent": "generate_payment_link_action",
-      "label_text": "Generate Payment Link"
-    }
-  },
-  {
-    "id": "79492242-791a-4c9e-b48b-7edb5237262c",
-    "document": "Service ID",
-    "metadata": {
-      "intent": "service_id_select",
-      "placeholder": "Service ID",
-      "element_id": "79492242-791a-4c9e-b48b-7edb5237262c",
-      "dom_matched": false,
-      "get_by_text": "Service ID",
-      "ocr_type": "select",
-      "type": "ocr",
-      "external": false,
-      "page_name": "ndml2",
-      "unique_name": "ndml2_service_id_select_service_id_select",
-      "project_id": 430,
-      "label_text": "Service ID"
-    }
-  },
-  {
-    "id": "2ef35a88-0b0b-46f5-82a6-9958e7994206",
-    "document": "GENERATE WEBFORM",
-    "metadata": {
-      "ocr_type": "button",
-      "project_id": 430,
-      "external": false,
-      "get_by_text": "GENERATE WEBFORM",
-      "page_name": "ndml2",
-      "intent": "generate_webform_action",
-      "placeholder": "GENERATE WEBFORM",
-      "label_text": "GENERATE WEBFORM",
-      "element_id": "2ef35a88-0b0b-46f5-82a6-9958e7994206",
-      "type": "ocr",
-      "unique_name": "ndml2_generate_webform_button_generate_webform_action",
       "dom_matched": false
     }
   },
   {
-    "id": "f37b930b-7611-475d-910a-434ecb087681",
-    "document": "Reference Id",
+    "id": "b6365e51-b49b-4ef0-87d9-6bd7c4883b0e",
+    "document": "Occupation",
     "metadata": {
-      "page_name": "ndml2",
-      "dom_matched": false,
-      "get_by_text": "Reference Id",
-      "label_text": "Reference Id",
-      "element_id": "f37b930b-7611-475d-910a-434ecb087681",
       "type": "ocr",
+      "placeholder": "Occupation",
+      "get_by_text": "Occupation",
+      "label_text": "Occupation",
+      "ocr_type": "textbox",
+      "intent": "occupation_field",
+      "page_name": "bank_add_customer",
+      "project_id": 2,
+      "dom_matched": false,
+      "element_id": "b6365e51-b49b-4ef0-87d9-6bd7c4883b0e",
       "external": false,
-      "ocr_type": "label",
-      "project_id": 430,
-      "placeholder": "Reference Id",
-      "intent": "reference_id_info",
-      "unique_name": "ndml2_reference_id_label_reference_id_info"
+      "unique_name": "bank_add_customer_occupation_textbox_occupation_field"
     }
   },
   {
-    "id": "8321ab10-ed74-4506-a121-0819f835921c",
-    "document": "Service Id",
+    "id": "8aef0397-2da8-46fd-8c56-49bbdf6c2cab",
+    "document": "Annual Income",
     "metadata": {
       "type": "ocr",
-      "element_id": "8321ab10-ed74-4506-a121-0819f835921c",
-      "ocr_type": "label",
-      "project_id": 430,
-      "label_text": "Service Id",
-      "external": false,
-      "get_by_text": "Service Id",
-      "intent": "service_id_info",
-      "unique_name": "ndml2_service_id_label_service_id_info",
-      "page_name": "ndml2",
+      "label_text": "Annual Income",
+      "get_by_text": "Annual Income",
+      "ocr_type": "textbox",
       "dom_matched": false,
-      "placeholder": "Service Id"
+      "page_name": "bank_add_customer",
+      "placeholder": "Annual Income",
+      "element_id": "8aef0397-2da8-46fd-8c56-49bbdf6c2cab",
+      "intent": "annual_income_field",
+      "external": false,
+      "unique_name": "bank_add_customer_annual_income_textbox_annual_income_field",
+      "project_id": 2
     }
   },
   {
-    "id": "52db8578-aacc-4b72-ba30-0fa3c27a68cd",
-    "document": "Service Description",
+    "id": "1925f35f-60e8-47b6-95cb-31501d74e91f",
+    "document": "Initial Deposit",
     "metadata": {
-      "ocr_type": "label",
-      "get_by_text": "Service Description",
-      "placeholder": "Service Description",
-      "intent": "service_description_info",
-      "project_id": 430,
-      "label_text": "Service Description",
-      "unique_name": "ndml2_service_description_label_service_description_info",
-      "element_id": "52db8578-aacc-4b72-ba30-0fa3c27a68cd",
-      "page_name": "ndml2",
+      "label_text": "Initial Deposit",
+      "element_id": "1925f35f-60e8-47b6-95cb-31501d74e91f",
+      "placeholder": "Initial Deposit",
+      "dom_matched": false,
+      "type": "ocr",
+      "ocr_type": "textbox",
+      "unique_name": "bank_add_customer_initial_deposit_textbox_initial_deposit_field",
+      "project_id": 2,
+      "page_name": "bank_add_customer",
+      "get_by_text": "Initial Deposit",
+      "external": false,
+      "intent": "initial_deposit_field"
+    }
+  },
+  {
+    "id": "ac1dcbb7-1ec9-44e0-b8fc-fac95963058e",
+    "document": "Cancel",
+    "metadata": {
+      "page_name": "bank_add_customer",
+      "type": "ocr",
+      "intent": "cancel_action",
+      "element_id": "ac1dcbb7-1ec9-44e0-b8fc-fac95963058e",
+      "unique_name": "bank_add_customer_cancel_button_cancel_action",
+      "ocr_type": "button",
+      "placeholder": "Cancel",
+      "project_id": 2,
+      "dom_matched": false,
+      "external": false,
+      "label_text": "Cancel",
+      "get_by_text": "Cancel"
+    }
+  },
+  {
+    "id": "cb0a9a8c-0013-44be-9b3b-1d6ec5cf1e6a",
+    "document": "Add Customer",
+    "metadata": {
+      "placeholder": "Add Customer",
+      "project_id": 2,
+      "unique_name": "bank_add_customer_add_customer_button_add_customer_action",
+      "ocr_type": "button",
+      "label_text": "Add Customer",
+      "page_name": "bank_add_customer",
+      "element_id": "cb0a9a8c-0013-44be-9b3b-1d6ec5cf1e6a",
+      "intent": "add_customer_action",
+      "get_by_text": "Add Customer",
       "type": "ocr",
       "dom_matched": false,
       "external": false
     }
   },
   {
-    "id": "b580ddad-7b15-4d3c-9d0c-6cf855e04e7d",
-    "document": "",
+    "id": "ae45ec7d-d130-4d73-8851-a4f833743cd7",
+    "document": "Bank CRM",
     "metadata": {
-      "intent": "info",
-      "type": "ocr",
-      "page_name": "ndml2",
-      "placeholder": "",
-      "project_id": 430,
-      "external": false,
-      "get_by_text": "",
+      "placeholder": "Bank CRM",
+      "label_text": "Bank CRM",
       "ocr_type": "label",
+      "unique_name": "bank_customer_bank_crm_label_bank_crm_info",
+      "page_name": "bank_customer",
+      "element_id": "ae45ec7d-d130-4d73-8851-a4f833743cd7",
+      "get_by_text": "Bank CRM",
       "dom_matched": false,
-      "element_id": "b580ddad-7b15-4d3c-9d0c-6cf855e04e7d",
-      "unique_name": "ndml2_label_info_a143bc67",
-      "label_text": ""
-    }
-  },
-  {
-    "id": "d8cf3a11-84c7-4eb6-aa9a-d10daab8f693",
-    "document": "Hony",
-    "metadata": {
-      "project_id": 430,
-      "ocr_type": "label",
-      "element_id": "d8cf3a11-84c7-4eb6-aa9a-d10daab8f693",
+      "intent": "bank_crm_info",
+      "project_id": 2,
       "external": false,
-      "type": "ocr",
-      "label_text": "Hony",
-      "unique_name": "ndml2_hony_label_hony_info",
-      "page_name": "ndml2",
-      "intent": "hony_info",
-      "dom_matched": false,
-      "get_by_text": "Hony",
-      "placeholder": "Hony"
-    }
-  },
-  {
-    "id": "63acaf09-8017-4834-a7b0-1f65ee144c47",
-    "document": "Logout",
-    "metadata": {
-      "placeholder": "Logout",
-      "unique_name": "ndml2_logout_button_logout_action",
-      "type": "ocr",
-      "dom_matched": false,
-      "page_name": "ndml2",
-      "project_id": 430,
-      "intent": "logout_action",
-      "label_text": "Logout",
-      "ocr_type": "button",
-      "external": false,
-      "get_by_text": "Logout",
-      "element_id": "63acaf09-8017-4834-a7b0-1f65ee144c47"
-    }
-  },
-  {
-    "id": "08c8b468-79f4-4de6-9b0f-f4cc9d374b41",
-    "document": "Created Date",
-    "metadata": {
-      "dom_matched": false,
-      "type": "ocr",
-      "element_id": "08c8b468-79f4-4de6-9b0f-f4cc9d374b41",
-      "project_id": 430,
-      "placeholder": "Created Date",
-      "page_name": "ndml2",
-      "external": false,
-      "ocr_type": "label",
-      "label_text": "Created Date",
-      "intent": "created_date_info",
-      "get_by_text": "Created Date",
-      "unique_name": "ndml2_created_date_label_created_date_info"
-    }
-  },
-  {
-    "id": "e81d3814-6136-4996-80d2-999c5a690281",
-    "document": "Expiry Date",
-    "metadata": {
-      "label_text": "Expiry Date",
-      "dom_matched": false,
-      "unique_name": "ndml2_expiry_date_label_expiry_date_info",
-      "get_by_text": "Expiry Date",
-      "element_id": "e81d3814-6136-4996-80d2-999c5a690281",
-      "project_id": 430,
-      "external": false,
-      "placeholder": "Expiry Date",
-      "page_name": "ndml2",
-      "intent": "expiry_date_info",
-      "ocr_type": "label",
       "type": "ocr"
     }
   },
   {
-    "id": "6a822b0c-e5c7-4fa3-9cbd-b718a173dc42",
-    "document": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=0baf23ec0743d503",
+    "id": "a129cada-d8bf-4a66-ac75-9f3e430ba032",
+    "document": "Dashboard",
     "metadata": {
-      "placeholder": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=0baf23ec0743d503",
-      "unique_name": "ndml2_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_0baf23ec0743d503_link_https_pilotsurepayndmlinsurepay_webapp_v2paycode0baf23ec0743d503_action",
-      "external": false,
-      "element_id": "6a822b0c-e5c7-4fa3-9cbd-b718a173dc42",
-      "type": "ocr",
-      "get_by_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=0baf23ec0743d503",
-      "label_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=0baf23ec0743d503",
       "dom_matched": false,
-      "page_name": "ndml2",
-      "project_id": 430,
-      "intent": "https_pilotsurepayndmlinsurepay_webapp_v2paycode0baf23ec0743d503_action",
+      "label_text": "Dashboard",
+      "element_id": "a129cada-d8bf-4a66-ac75-9f3e430ba032",
+      "get_by_text": "Dashboard",
+      "project_id": 2,
+      "unique_name": "bank_customer_dashboard_link_dashboard_action",
+      "type": "ocr",
+      "page_name": "bank_customer",
+      "intent": "dashboard_action",
+      "ocr_type": "link",
+      "placeholder": "Dashboard",
+      "external": false
+    }
+  },
+  {
+    "id": "f25d9050-556f-448a-9689-e1f74973b5f1",
+    "document": "Customers",
+    "metadata": {
+      "page_name": "bank_customer",
+      "intent": "customers_action",
+      "get_by_text": "Customers",
+      "type": "ocr",
+      "placeholder": "Customers",
+      "dom_matched": false,
+      "project_id": 2,
+      "unique_name": "bank_customer_customers_link_customers_action",
+      "element_id": "f25d9050-556f-448a-9689-e1f74973b5f1",
+      "label_text": "Customers",
+      "external": false,
       "ocr_type": "link"
     }
   },
   {
-    "id": "552bfb38-a88f-445d-b769-095c581c4d02",
-    "document": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=7f83228f11a905e8",
+    "id": "3454f9ad-72de-4320-8f2d-6b158a59877f",
+    "document": "Loans",
     "metadata": {
-      "label_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=7f83228f11a905e8",
+      "project_id": 2,
+      "get_by_text": "Loans",
+      "page_name": "bank_customer",
+      "unique_name": "bank_customer_loans_link_loans_action",
       "type": "ocr",
-      "external": false,
-      "dom_matched": false,
-      "get_by_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=7f83228f11a905e8",
-      "page_name": "ndml2",
+      "intent": "loans_action",
+      "placeholder": "Loans",
+      "element_id": "3454f9ad-72de-4320-8f2d-6b158a59877f",
       "ocr_type": "link",
-      "element_id": "552bfb38-a88f-445d-b769-095c581c4d02",
-      "unique_name": "ndml2_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_7f83228f11a905e8_link_https_pilotsurepayndmlinsurepay_webapp_v2paycode7f83228f11a905e8_action",
-      "project_id": 430,
-      "placeholder": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=7f83228f11a905e8",
-      "intent": "https_pilotsurepayndmlinsurepay_webapp_v2paycode7f83228f11a905e8_action"
-    }
-  },
-  {
-    "id": "279b02c4-c006-4fbc-b6ce-b99ca772cf00",
-    "document": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=758c32183c98c1f6",
-    "metadata": {
-      "intent": "https_pilotsurepayndmlinsurepay_webapp_v2paycode758c32183c98c1f6_action",
-      "get_by_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=758c32183c98c1f6",
-      "placeholder": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=758c32183c98c1f6",
-      "dom_matched": false,
-      "element_id": "279b02c4-c006-4fbc-b6ce-b99ca772cf00",
+      "label_text": "Loans",
       "external": false,
-      "label_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=758c32183c98c1f6",
-      "type": "ocr",
-      "unique_name": "ndml2_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_758c32183c98c1f6_link_https_pilotsurepayndmlinsurepay_webapp_v2paycode758c32183c98c1f6_action",
-      "project_id": 430,
-      "ocr_type": "link",
-      "page_name": "ndml2"
-    }
-  },
-  {
-    "id": "989b542d-d280-4fea-8489-9cc24d1e096e",
-    "document": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=5c90026df3df4520",
-    "metadata": {
-      "element_id": "989b542d-d280-4fea-8489-9cc24d1e096e",
-      "intent": "https_pilotsurepayndmlinsurepay_webapp_v2paycode5c90026df3df4520_action",
-      "type": "ocr",
-      "dom_matched": false,
-      "external": false,
-      "unique_name": "ndml2_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_5c90026df3df4520_link_https_pilotsurepayndmlinsurepay_webapp_v2paycode5c90026df3df4520_action",
-      "project_id": 430,
-      "ocr_type": "link",
-      "get_by_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=5c90026df3df4520",
-      "page_name": "ndml2",
-      "label_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=5c90026df3df4520",
-      "placeholder": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=5c90026df3df4520"
-    }
-  },
-  {
-    "id": "9fe0c9ef-6903-4bc6-b46b-9dcc26730d57",
-    "document": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=79491bde92b5ef8",
-    "metadata": {
-      "type": "ocr",
-      "get_by_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=79491bde92b5ef8",
-      "label_text": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=79491bde92b5ef8",
-      "element_id": "9fe0c9ef-6903-4bc6-b46b-9dcc26730d57",
-      "intent": "https_pilotsurepayndmlinsurepay_webapp_v2paycode79491bde92b5ef8_action",
-      "dom_matched": false,
-      "placeholder": "https - //pilot.surepay.ndml.in/surepay - webapp - v2/?payCode=79491bde92b5ef8",
-      "external": false,
-      "ocr_type": "link",
-      "page_name": "ndml2",
-      "unique_name": "ndml2_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_79491bde92b5ef8_link_https_pilotsurepayndmlinsurepay_webapp_v2paycode79491bde92b5ef8_action",
-      "project_id": 430
-    }
-  },
-  {
-    "id": "e030585d-06a6-4338-9a16-14e5bd11fb46",
-    "document": "Username",
-    "metadata": {
-      "get_by_text": "Username",
-      "label_text": "Username",
-      "project_id": 430,
-      "type": "ocr",
-      "element_id": "e030585d-06a6-4338-9a16-14e5bd11fb46",
-      "placeholder": "Username",
-      "external": false,
-      "page_name": "ndml1",
-      "intent": "username_field",
-      "ocr_type": "textbox",
-      "unique_name": "ndml1_username_textbox_username_field",
       "dom_matched": false
     }
   },
   {
-    "id": "53c03f08-20a5-46a1-9e1f-e85867841b02",
-    "document": "Password",
+    "id": "5e23da37-376e-4124-86c9-f8dc9ea85f85",
+    "document": "Transactions",
     "metadata": {
-      "ocr_type": "textbox",
       "external": false,
-      "type": "ocr",
-      "get_by_text": "Password",
-      "label_text": "Password",
-      "unique_name": "ndml1_password_textbox_password_field",
+      "get_by_text": "Transactions",
+      "project_id": 2,
+      "unique_name": "bank_customer_transactions_link_transactions_action",
+      "intent": "transactions_action",
       "dom_matched": false,
-      "intent": "password_field",
-      "element_id": "53c03f08-20a5-46a1-9e1f-e85867841b02",
-      "project_id": 430,
-      "page_name": "ndml1",
-      "placeholder": "Password"
+      "element_id": "5e23da37-376e-4124-86c9-f8dc9ea85f85",
+      "type": "ocr",
+      "placeholder": "Transactions",
+      "label_text": "Transactions",
+      "page_name": "bank_customer",
+      "ocr_type": "link"
     }
   },
   {
-    "id": "59793baf-2a6a-421f-b6f7-6924b272c029",
-    "document": "Captcha",
+    "id": "14ed6fdb-6803-4c63-8086-7aa61a123153",
+    "document": "Tasks",
     "metadata": {
-      "get_by_text": "Captcha",
-      "page_name": "ndml1",
       "external": false,
-      "label_text": "Captcha",
-      "placeholder": "Captcha",
-      "project_id": 430,
-      "element_id": "59793baf-2a6a-421f-b6f7-6924b272c029",
-      "intent": "captcha_field",
-      "unique_name": "ndml1_captcha_textbox_captcha_field",
-      "ocr_type": "textbox",
+      "page_name": "bank_customer",
+      "element_id": "14ed6fdb-6803-4c63-8086-7aa61a123153",
+      "label_text": "Tasks",
+      "project_id": 2,
+      "get_by_text": "Tasks",
+      "placeholder": "Tasks",
+      "ocr_type": "link",
+      "unique_name": "bank_customer_tasks_link_tasks_action",
+      "type": "ocr",
       "dom_matched": false,
+      "intent": "tasks_action"
+    }
+  },
+  {
+    "id": "3fdae23b-628e-4731-8515-c48122c67e28",
+    "document": "Reports",
+    "metadata": {
+      "ocr_type": "link",
+      "placeholder": "Reports",
+      "unique_name": "bank_customer_reports_link_reports_action",
+      "dom_matched": false,
+      "element_id": "3fdae23b-628e-4731-8515-c48122c67e28",
+      "page_name": "bank_customer",
+      "project_id": 2,
+      "type": "ocr",
+      "get_by_text": "Reports",
+      "intent": "reports_action",
+      "external": false,
+      "label_text": "Reports"
+    }
+  },
+  {
+    "id": "90aec831-908c-4a0e-9eb8-5e32a448b9af",
+    "document": "Analytics",
+    "metadata": {
+      "intent": "analytics_action",
+      "ocr_type": "link",
+      "get_by_text": "Analytics",
+      "dom_matched": false,
+      "page_name": "bank_customer",
+      "unique_name": "bank_customer_analytics_link_analytics_action",
+      "placeholder": "Analytics",
+      "label_text": "Analytics",
+      "project_id": 2,
+      "external": false,
+      "type": "ocr",
+      "element_id": "90aec831-908c-4a0e-9eb8-5e32a448b9af"
+    }
+  },
+  {
+    "id": "121bb795-159e-4698-8aaf-53851ab1fa65",
+    "document": "Settings",
+    "metadata": {
+      "dom_matched": false,
+      "external": false,
+      "label_text": "Settings",
+      "get_by_text": "Settings",
+      "intent": "settings_action",
+      "project_id": 2,
+      "placeholder": "Settings",
+      "type": "ocr",
+      "ocr_type": "link",
+      "page_name": "bank_customer",
+      "element_id": "121bb795-159e-4698-8aaf-53851ab1fa65",
+      "unique_name": "bank_customer_settings_link_settings_action"
+    }
+  },
+  {
+    "id": "33de1361-bbc1-4df2-ae3a-185bbb34cc25",
+    "document": "Search customers, loans, transactions...",
+    "metadata": {
+      "intent": "search_customers_loans_transactions_field",
+      "get_by_text": "Search customers, loans, transactions...",
+      "placeholder": "Search customers, loans, transactions...",
+      "ocr_type": "textbox",
+      "label_text": "Search customers, loans, transactions...",
+      "type": "ocr",
+      "page_name": "bank_customer",
+      "external": false,
+      "project_id": 2,
+      "unique_name": "bank_customer_search_customers_loans_transactions_textbox_search_customers_loans_transactions_field",
+      "dom_matched": false,
+      "element_id": "33de1361-bbc1-4df2-ae3a-185bbb34cc25"
+    }
+  },
+  {
+    "id": "489dd493-3155-4f58-9ea0-4943c0e18d77",
+    "document": "Customers",
+    "metadata": {
+      "ocr_type": "label",
+      "type": "ocr",
+      "placeholder": "Customers",
+      "unique_name": "bank_customer_customers_label_customers_info",
+      "element_id": "489dd493-3155-4f58-9ea0-4943c0e18d77",
+      "project_id": 2,
+      "page_name": "bank_customer",
+      "dom_matched": false,
+      "get_by_text": "Customers",
+      "intent": "customers_info",
+      "label_text": "Customers",
+      "external": false
+    }
+  },
+  {
+    "id": "0ebf19d6-f152-4417-ae30-bcdbac1a3249",
+    "document": "Search customers...",
+    "metadata": {
+      "ocr_type": "textbox",
+      "external": false,
+      "intent": "search_customers_field",
+      "element_id": "0ebf19d6-f152-4417-ae30-bcdbac1a3249",
+      "type": "ocr",
+      "dom_matched": false,
+      "project_id": 2,
+      "label_text": "Search customers...",
+      "placeholder": "Search customers...",
+      "get_by_text": "Search customers...",
+      "page_name": "bank_customer",
+      "unique_name": "bank_customer_search_customers_textbox_search_customers_field"
+    }
+  },
+  {
+    "id": "cb796696-a6b7-499e-89c9-31d56dd2a5b6",
+    "document": "Customer",
+    "metadata": {
+      "placeholder": "Customer",
+      "type": "ocr",
+      "label_text": "Customer",
+      "external": false,
+      "element_id": "cb796696-a6b7-499e-89c9-31d56dd2a5b6",
+      "ocr_type": "label",
+      "page_name": "bank_customer",
+      "unique_name": "bank_customer_customer_label_customer_info",
+      "intent": "customer_info",
+      "dom_matched": false,
+      "get_by_text": "Customer",
+      "project_id": 2
+    }
+  },
+  {
+    "id": "3fdffe03-598b-4e24-95d3-47176b84fdf1",
+    "document": "Account Type",
+    "metadata": {
+      "project_id": 2,
+      "label_text": "Account Type",
+      "page_name": "bank_customer",
+      "element_id": "3fdffe03-598b-4e24-95d3-47176b84fdf1",
+      "unique_name": "bank_customer_account_type_label_account_type_info",
+      "placeholder": "Account Type",
+      "type": "ocr",
+      "external": false,
+      "get_by_text": "Account Type",
+      "ocr_type": "label",
+      "dom_matched": false,
+      "intent": "account_type_info"
+    }
+  },
+  {
+    "id": "debe704a-7c9e-4713-b11e-18223bd94d30",
+    "document": "Balance",
+    "metadata": {
+      "page_name": "bank_customer",
+      "external": false,
+      "label_text": "Balance",
+      "type": "ocr",
+      "dom_matched": false,
+      "ocr_type": "label",
+      "placeholder": "Balance",
+      "get_by_text": "Balance",
+      "unique_name": "bank_customer_balance_label_balance_info",
+      "intent": "balance_info",
+      "element_id": "debe704a-7c9e-4713-b11e-18223bd94d30",
+      "project_id": 2
+    }
+  },
+  {
+    "id": "9276d0db-1790-4e56-bb72-bfbbeb8b0d55",
+    "document": "Sarah Johnson",
+    "metadata": {
+      "unique_name": "bank_customer_sarah_johnson_link_sarah_johnson_action",
+      "get_by_text": "Sarah Johnson",
+      "placeholder": "Sarah Johnson",
+      "type": "ocr",
+      "label_text": "Sarah Johnson",
+      "dom_matched": false,
+      "element_id": "9276d0db-1790-4e56-bb72-bfbbeb8b0d55",
+      "page_name": "bank_customer",
+      "project_id": 2,
+      "ocr_type": "link",
+      "intent": "sarah_johnson_action",
+      "external": false
+    }
+  },
+  {
+    "id": "fcb6ec28-e21e-45c1-8433-b42c7d800334",
+    "document": "Michael Chen",
+    "metadata": {
+      "get_by_text": "Michael Chen",
+      "label_text": "Michael Chen",
+      "ocr_type": "link",
+      "placeholder": "Michael Chen",
+      "element_id": "fcb6ec28-e21e-45c1-8433-b42c7d800334",
+      "project_id": 2,
+      "type": "ocr",
+      "dom_matched": false,
+      "external": false,
+      "intent": "michael_chen_action",
+      "unique_name": "bank_customer_michael_chen_link_michael_chen_action",
+      "page_name": "bank_customer"
+    }
+  },
+  {
+    "id": "79fdf796-b4e4-449f-860b-886161da4e18",
+    "document": "Emma Davis",
+    "metadata": {
+      "placeholder": "Emma Davis",
+      "page_name": "bank_customer",
+      "get_by_text": "Emma Davis",
+      "dom_matched": false,
+      "ocr_type": "link",
+      "project_id": 2,
+      "type": "ocr",
+      "label_text": "Emma Davis",
+      "element_id": "79fdf796-b4e4-449f-860b-886161da4e18",
+      "unique_name": "bank_customer_emma_davis_link_emma_davis_action",
+      "intent": "emma_davis_action",
+      "external": false
+    }
+  },
+  {
+    "id": "667f358a-d381-4787-92e3-6a533fea5319",
+    "document": "John Doe",
+    "metadata": {
+      "element_id": "667f358a-d381-4787-92e3-6a533fea5319",
+      "placeholder": "John Doe",
+      "label_text": "John Doe",
+      "project_id": 2,
+      "dom_matched": false,
+      "ocr_type": "iconbutton",
+      "unique_name": "bank_customer_john_doe_iconbutton_john_doe_action",
+      "type": "ocr",
+      "intent": "john_doe_action",
+      "get_by_text": "John Doe",
+      "page_name": "bank_customer",
+      "external": false
+    }
+  },
+  {
+    "id": "e37d20ae-4cc2-44b8-b29b-61d24f1a397c",
+    "document": "Export",
+    "metadata": {
+      "element_id": "e37d20ae-4cc2-44b8-b29b-61d24f1a397c",
+      "type": "ocr",
+      "label_text": "Export",
+      "project_id": 2,
+      "unique_name": "bank_customer_export_button_export_action",
+      "ocr_type": "button",
+      "placeholder": "Export",
+      "external": false,
+      "get_by_text": "Export",
+      "dom_matched": false,
+      "page_name": "bank_customer",
+      "intent": "export_action"
+    }
+  },
+  {
+    "id": "6996bd5a-cf43-4e62-b0d5-bb90140b7001",
+    "document": "Add new Customer",
+    "metadata": {
+      "project_id": 2,
+      "get_by_text": "Add new Customer",
+      "intent": "add_new_customer_action",
+      "element_id": "6996bd5a-cf43-4e62-b0d5-bb90140b7001",
+      "dom_matched": false,
+      "placeholder": "Add new Customer",
+      "unique_name": "bank_customer_add_new_customer_button_add_new_customer_action",
+      "external": false,
+      "type": "ocr",
+      "label_text": "Add new Customer",
+      "ocr_type": "button",
+      "page_name": "bank_customer"
+    }
+  },
+  {
+    "id": "3ca47ae1-b701-43f8-9d96-b48c33f2787c",
+    "document": "Filters",
+    "metadata": {
+      "type": "ocr",
+      "unique_name": "bank_customer_filters_button_filters_action",
+      "external": false,
+      "label_text": "Filters",
+      "dom_matched": false,
+      "get_by_text": "Filters",
+      "placeholder": "Filters",
+      "intent": "filters_action",
+      "ocr_type": "button",
+      "element_id": "3ca47ae1-b701-43f8-9d96-b48c33f2787c",
+      "page_name": "bank_customer",
+      "project_id": 2
+    }
+  },
+  {
+    "id": "b11c0573-3476-4e93-882a-cc1b49ab8c22",
+    "document": "Status",
+    "metadata": {
+      "ocr_type": "label",
+      "placeholder": "Status",
+      "page_name": "bank_customer",
+      "get_by_text": "Status",
+      "project_id": 2,
+      "type": "ocr",
+      "external": false,
+      "intent": "status_info",
+      "unique_name": "bank_customer_status_label_status_info",
+      "dom_matched": false,
+      "element_id": "b11c0573-3476-4e93-882a-cc1b49ab8c22",
+      "label_text": "Status"
+    }
+  },
+  {
+    "id": "02d22fb6-6b95-490f-a57a-6ca13f3ec4a3",
+    "document": "Join Date",
+    "metadata": {
+      "placeholder": "Join Date",
+      "project_id": 2,
+      "element_id": "02d22fb6-6b95-490f-a57a-6ca13f3ec4a3",
+      "external": false,
+      "intent": "join_date_info",
+      "page_name": "bank_customer",
+      "type": "ocr",
+      "ocr_type": "label",
+      "get_by_text": "Join Date",
+      "label_text": "Join Date",
+      "unique_name": "bank_customer_join_date_label_join_date_info",
+      "dom_matched": false
+    }
+  },
+  {
+    "id": "80e7404f-3a40-4ee9-beea-ed8db11fb491",
+    "document": "Actions",
+    "metadata": {
+      "label_text": "Actions",
+      "intent": "actions_info",
+      "project_id": 2,
+      "unique_name": "bank_customer_actions_label_actions_info",
+      "dom_matched": false,
+      "page_name": "bank_customer",
+      "type": "ocr",
+      "placeholder": "Actions",
+      "element_id": "80e7404f-3a40-4ee9-beea-ed8db11fb491",
+      "external": false,
+      "ocr_type": "label",
+      "get_by_text": "Actions"
+    }
+  },
+  {
+    "id": "febaf965-98ac-4289-8b21-0e15adb50866",
+    "document": "view icon",
+    "metadata": {
+      "ocr_type": "iconbutton",
+      "dom_matched": false,
+      "unique_name": "bank_customer_view_icon_iconbutton_view_icon_action",
+      "project_id": 2,
+      "element_id": "febaf965-98ac-4289-8b21-0e15adb50866",
+      "placeholder": "view icon",
+      "label_text": "view icon",
+      "get_by_text": "view icon",
+      "intent": "view_icon_action",
+      "external": false,
+      "page_name": "bank_customer",
       "type": "ocr"
     }
   },
   {
-    "id": "bdd3f0f5-1b2a-46aa-8247-271e3633ba6f",
-    "document": "Sign In",
+    "id": "ef83f72b-c27b-4c26-84a7-3f66dccda15e",
+    "document": "edit icon",
     "metadata": {
-      "page_name": "ndml1",
+      "ocr_type": "iconbutton",
+      "project_id": 2,
+      "unique_name": "bank_customer_edit_icon_iconbutton_edit_icon_action",
+      "page_name": "bank_customer",
+      "dom_matched": false,
+      "get_by_text": "edit icon",
+      "external": false,
+      "placeholder": "edit icon",
+      "element_id": "ef83f72b-c27b-4c26-84a7-3f66dccda15e",
+      "label_text": "edit icon",
+      "intent": "edit_icon_action",
+      "type": "ocr"
+    }
+  },
+  {
+    "id": "b07f9091-100a-4331-8cb9-95f1ac0d7f3d",
+    "document": "Edit with Lovable",
+    "metadata": {
+      "unique_name": "bank_customer_edit_with_lovable_button_edit_with_lovable_action",
+      "label_text": "Edit with Lovable",
+      "placeholder": "Edit with Lovable",
+      "element_id": "b07f9091-100a-4331-8cb9-95f1ac0d7f3d",
+      "ocr_type": "button",
       "type": "ocr",
       "dom_matched": false,
-      "element_id": "bdd3f0f5-1b2a-46aa-8247-271e3633ba6f",
+      "page_name": "bank_customer",
+      "project_id": 2,
+      "get_by_text": "Edit with Lovable",
+      "intent": "edit_with_lovable_action",
+      "external": false
+    }
+  },
+  {
+    "id": "9592e7d8-46e2-4014-85e9-af362eedc017",
+    "document": "Bank CRM",
+    "metadata": {
+      "ocr_type": "label",
+      "type": "ocr",
+      "unique_name": "custmr_bank_crm_label_bank_crm_info",
+      "get_by_text": "Bank CRM",
+      "page_name": "custmr",
+      "project_id": 2,
+      "dom_matched": false,
       "external": false,
-      "placeholder": "Sign In",
-      "intent": "sign_in_action",
-      "get_by_text": "Sign In",
-      "unique_name": "ndml1_sign_in_button_sign_in_action",
-      "label_text": "Sign In",
-      "project_id": 430,
+      "element_id": "9592e7d8-46e2-4014-85e9-af362eedc017",
+      "label_text": "Bank CRM",
+      "intent": "bank_crm_info",
+      "placeholder": "Bank CRM"
+    }
+  },
+  {
+    "id": "ea7b0689-b662-434c-af6b-dd5559dd2a33",
+    "document": "Dashboard",
+    "metadata": {
+      "placeholder": "Dashboard",
+      "unique_name": "custmr_dashboard_link_dashboard_action",
+      "page_name": "custmr",
+      "intent": "dashboard_action",
+      "get_by_text": "Dashboard",
+      "element_id": "ea7b0689-b662-434c-af6b-dd5559dd2a33",
+      "external": false,
+      "type": "ocr",
+      "ocr_type": "link",
+      "label_text": "Dashboard",
+      "dom_matched": false,
+      "project_id": 2
+    }
+  },
+  {
+    "id": "efa36759-d274-4048-81d4-a465f63b6219",
+    "document": "Customers",
+    "metadata": {
+      "project_id": 2,
+      "unique_name": "custmr_customers_link_customers_action",
+      "type": "ocr",
+      "ocr_type": "link",
+      "external": false,
+      "label_text": "Customers",
+      "get_by_text": "Customers",
+      "placeholder": "Customers",
+      "dom_matched": false,
+      "page_name": "custmr",
+      "intent": "customers_action",
+      "element_id": "efa36759-d274-4048-81d4-a465f63b6219"
+    }
+  },
+  {
+    "id": "23631d82-1013-4358-a138-34ead97ba444",
+    "document": "Loans",
+    "metadata": {
+      "ocr_type": "link",
+      "get_by_text": "Loans",
+      "placeholder": "Loans",
+      "element_id": "23631d82-1013-4358-a138-34ead97ba444",
+      "page_name": "custmr",
+      "label_text": "Loans",
+      "unique_name": "custmr_loans_link_loans_action",
+      "dom_matched": false,
+      "external": false,
+      "intent": "loans_action",
+      "project_id": 2,
+      "type": "ocr"
+    }
+  },
+  {
+    "id": "e9f5fc16-e639-47ba-bd6a-7f5e558676c6",
+    "document": "Transactions",
+    "metadata": {
+      "external": false,
+      "dom_matched": false,
+      "get_by_text": "Transactions",
+      "page_name": "custmr",
+      "ocr_type": "link",
+      "project_id": 2,
+      "element_id": "e9f5fc16-e639-47ba-bd6a-7f5e558676c6",
+      "placeholder": "Transactions",
+      "intent": "transactions_action",
+      "unique_name": "custmr_transactions_link_transactions_action",
+      "label_text": "Transactions",
+      "type": "ocr"
+    }
+  },
+  {
+    "id": "d767d596-9c23-48a3-b3b3-3c23429302c5",
+    "document": "Tasks",
+    "metadata": {
+      "external": false,
+      "ocr_type": "link",
+      "placeholder": "Tasks",
+      "label_text": "Tasks",
+      "type": "ocr",
+      "element_id": "d767d596-9c23-48a3-b3b3-3c23429302c5",
+      "project_id": 2,
+      "unique_name": "custmr_tasks_link_tasks_action",
+      "intent": "tasks_action",
+      "get_by_text": "Tasks",
+      "page_name": "custmr",
+      "dom_matched": false
+    }
+  },
+  {
+    "id": "0fb0766c-0b98-46b4-a138-e4b9dc61610c",
+    "document": "Reports",
+    "metadata": {
+      "type": "ocr",
+      "dom_matched": false,
+      "external": false,
+      "label_text": "Reports",
+      "placeholder": "Reports",
+      "project_id": 2,
+      "unique_name": "custmr_reports_link_reports_action",
+      "page_name": "custmr",
+      "ocr_type": "link",
+      "element_id": "0fb0766c-0b98-46b4-a138-e4b9dc61610c",
+      "get_by_text": "Reports",
+      "intent": "reports_action"
+    }
+  },
+  {
+    "id": "22415556-2406-48ba-9e91-4ced0390b42e",
+    "document": "Analytics",
+    "metadata": {
+      "external": false,
+      "element_id": "22415556-2406-48ba-9e91-4ced0390b42e",
+      "placeholder": "Analytics",
+      "page_name": "custmr",
+      "intent": "analytics_action",
+      "get_by_text": "Analytics",
+      "project_id": 2,
+      "dom_matched": false,
+      "unique_name": "custmr_analytics_link_analytics_action",
+      "label_text": "Analytics",
+      "type": "ocr",
+      "ocr_type": "link"
+    }
+  },
+  {
+    "id": "75baa05c-1b05-4227-a1a5-38435b0892c0",
+    "document": "Settings",
+    "metadata": {
+      "element_id": "75baa05c-1b05-4227-a1a5-38435b0892c0",
+      "intent": "settings_action",
+      "unique_name": "custmr_settings_link_settings_action",
+      "dom_matched": false,
+      "page_name": "custmr",
+      "placeholder": "Settings",
+      "type": "ocr",
+      "project_id": 2,
+      "label_text": "Settings",
+      "get_by_text": "Settings",
+      "ocr_type": "link",
+      "external": false
+    }
+  },
+  {
+    "id": "1476292d-9d15-4e22-a5ff-896e3742ac6e",
+    "document": "Search customers, loans, transactions...",
+    "metadata": {
+      "intent": "search_customers_loans_transactions_field",
+      "unique_name": "custmr_search_customers_loans_transactions_textbox_search_customers_loans_transactions_field",
+      "ocr_type": "textbox",
+      "external": false,
+      "element_id": "1476292d-9d15-4e22-a5ff-896e3742ac6e",
+      "page_name": "custmr",
+      "dom_matched": false,
+      "get_by_text": "Search customers, loans, transactions...",
+      "label_text": "Search customers, loans, transactions...",
+      "project_id": 2,
+      "type": "ocr",
+      "placeholder": "Search customers, loans, transactions..."
+    }
+  },
+  {
+    "id": "96f6d388-b6e7-4091-9875-2c69bc6559c6",
+    "document": "Customers",
+    "metadata": {
+      "placeholder": "Customers",
+      "page_name": "custmr",
+      "ocr_type": "label",
+      "project_id": 2,
+      "external": false,
+      "type": "ocr",
+      "intent": "customers_info",
+      "get_by_text": "Customers",
+      "label_text": "Customers",
+      "element_id": "96f6d388-b6e7-4091-9875-2c69bc6559c6",
+      "dom_matched": false,
+      "unique_name": "custmr_customers_label_customers_info"
+    }
+  },
+  {
+    "id": "cea325a3-7375-496e-8e4b-2561169a1d07",
+    "document": "Search customers...",
+    "metadata": {
+      "external": false,
+      "unique_name": "custmr_search_customers_textbox_search_customers_field",
+      "type": "ocr",
+      "get_by_text": "Search customers...",
+      "placeholder": "Search customers...",
+      "project_id": 2,
+      "ocr_type": "textbox",
+      "element_id": "cea325a3-7375-496e-8e4b-2561169a1d07",
+      "label_text": "Search customers...",
+      "dom_matched": false,
+      "intent": "search_customers_field",
+      "page_name": "custmr"
+    }
+  },
+  {
+    "id": "37a9fd29-66a6-4b27-81ce-e10ff9342879",
+    "document": "Customer List",
+    "metadata": {
+      "get_by_text": "Customer List",
+      "ocr_type": "label",
+      "project_id": 2,
+      "type": "ocr",
+      "placeholder": "Customer List",
+      "unique_name": "custmr_customer_list_label_customer_list_info",
+      "page_name": "custmr",
+      "intent": "customer_list_info",
+      "label_text": "Customer List",
+      "external": false,
+      "element_id": "37a9fd29-66a6-4b27-81ce-e10ff9342879",
+      "dom_matched": false
+    }
+  },
+  {
+    "id": "8eaff7cb-117e-4114-8436-691d9a012a7f",
+    "document": "Customer",
+    "metadata": {
+      "placeholder": "Customer",
+      "external": false,
+      "intent": "customer_info",
+      "element_id": "8eaff7cb-117e-4114-8436-691d9a012a7f",
+      "label_text": "Customer",
+      "project_id": 2,
+      "dom_matched": false,
+      "unique_name": "custmr_customer_label_customer_info",
+      "type": "ocr",
+      "ocr_type": "label",
+      "get_by_text": "Customer",
+      "page_name": "custmr"
+    }
+  },
+  {
+    "id": "09841899-5e65-4dd3-abc1-64a05fc8c0db",
+    "document": "Account Type",
+    "metadata": {
+      "project_id": 2,
+      "external": false,
+      "unique_name": "custmr_account_type_label_account_type_info",
+      "dom_matched": false,
+      "placeholder": "Account Type",
+      "get_by_text": "Account Type",
+      "type": "ocr",
+      "intent": "account_type_info",
+      "element_id": "09841899-5e65-4dd3-abc1-64a05fc8c0db",
+      "ocr_type": "label",
+      "label_text": "Account Type",
+      "page_name": "custmr"
+    }
+  },
+  {
+    "id": "736359d5-80e2-4bfb-85b5-a406b6b3f549",
+    "document": "Balance",
+    "metadata": {
+      "type": "ocr",
+      "get_by_text": "Balance",
+      "page_name": "custmr",
+      "ocr_type": "label",
+      "placeholder": "Balance",
+      "intent": "balance_info",
+      "unique_name": "custmr_balance_label_balance_info",
+      "element_id": "736359d5-80e2-4bfb-85b5-a406b6b3f549",
+      "label_text": "Balance",
+      "dom_matched": false,
+      "external": false,
+      "project_id": 2
+    }
+  },
+  {
+    "id": "2b0fd9ca-652c-48e7-b2c2-bced16080799",
+    "document": "Sarah Johnson",
+    "metadata": {
+      "project_id": 2,
+      "dom_matched": false,
+      "unique_name": "custmr_sarah_johnson_label_sarah_johnson_info",
+      "page_name": "custmr",
+      "type": "ocr",
+      "placeholder": "Sarah Johnson",
+      "external": false,
+      "label_text": "Sarah Johnson",
+      "intent": "sarah_johnson_info",
+      "element_id": "2b0fd9ca-652c-48e7-b2c2-bced16080799",
+      "ocr_type": "label",
+      "get_by_text": "Sarah Johnson"
+    }
+  },
+  {
+    "id": "98b52c67-a5c4-444b-836d-7cc49463ee41",
+    "document": "Premium",
+    "metadata": {
+      "page_name": "custmr",
+      "type": "ocr",
+      "ocr_type": "label",
+      "get_by_text": "Premium",
+      "label_text": "Premium",
+      "intent": "premium_info",
+      "unique_name": "custmr_premium_label_premium_info",
+      "project_id": 2,
+      "dom_matched": false,
+      "element_id": "98b52c67-a5c4-444b-836d-7cc49463ee41",
+      "placeholder": "Premium",
+      "external": false
+    }
+  },
+  {
+    "id": "7d1058bf-b8c1-477c-b20f-21fdbcfce650",
+    "document": "Michael Chen",
+    "metadata": {
+      "unique_name": "custmr_michael_chen_label_michael_chen_info",
+      "get_by_text": "Michael Chen",
+      "ocr_type": "label",
+      "external": false,
+      "intent": "michael_chen_info",
+      "type": "ocr",
+      "project_id": 2,
+      "page_name": "custmr",
+      "label_text": "Michael Chen",
+      "dom_matched": false,
+      "placeholder": "Michael Chen",
+      "element_id": "7d1058bf-b8c1-477c-b20f-21fdbcfce650"
+    }
+  },
+  {
+    "id": "2248682c-c212-4297-be21-d9abf6ffced1",
+    "document": "Standard",
+    "metadata": {
+      "project_id": 2,
+      "ocr_type": "label",
+      "placeholder": "Standard",
+      "intent": "standard_info",
+      "element_id": "2248682c-c212-4297-be21-d9abf6ffced1",
+      "external": false,
+      "get_by_text": "Standard",
+      "page_name": "custmr",
+      "unique_name": "custmr_standard_label_standard_info",
+      "label_text": "Standard",
+      "type": "ocr",
+      "dom_matched": false
+    }
+  },
+  {
+    "id": "e3e6a258-7a56-4464-9052-ed9b0b6f29b9",
+    "document": "Emma Davis",
+    "metadata": {
+      "external": false,
+      "page_name": "custmr",
+      "dom_matched": false,
+      "get_by_text": "Emma Davis",
+      "element_id": "e3e6a258-7a56-4464-9052-ed9b0b6f29b9",
+      "label_text": "Emma Davis",
+      "placeholder": "Emma Davis",
+      "ocr_type": "label",
+      "type": "ocr",
+      "project_id": 2,
+      "intent": "emma_davis_info",
+      "unique_name": "custmr_emma_davis_label_emma_davis_info"
+    }
+  },
+  {
+    "id": "eb5b0071-11ff-4b51-be5d-2ef4fbd2f9c6",
+    "document": "Export",
+    "metadata": {
+      "get_by_text": "Export",
+      "intent": "export_action",
+      "page_name": "custmr",
+      "placeholder": "Export",
+      "external": false,
+      "dom_matched": false,
+      "element_id": "eb5b0071-11ff-4b51-be5d-2ef4fbd2f9c6",
+      "type": "ocr",
+      "label_text": "Export",
+      "unique_name": "custmr_export_button_export_action",
+      "project_id": 2,
       "ocr_type": "button"
+    }
+  },
+  {
+    "id": "043aec2d-30b6-46da-8dfb-f403156a5296",
+    "document": "Create customer",
+    "metadata": {
+      "label_text": "Create customer",
+      "page_name": "custmr",
+      "project_id": 2,
+      "type": "ocr",
+      "placeholder": "Create customer",
+      "get_by_text": "Create customer",
+      "unique_name": "custmr_create_customer_button_create_customer_action",
+      "dom_matched": false,
+      "intent": "create_customer_action",
+      "element_id": "043aec2d-30b6-46da-8dfb-f403156a5296",
+      "ocr_type": "button",
+      "external": false
+    }
+  },
+  {
+    "id": "9e31ede7-0ac9-439e-8266-6342c6b2aa22",
+    "document": "Filters",
+    "metadata": {
+      "intent": "filters_action",
+      "unique_name": "custmr_filters_button_filters_action",
+      "get_by_text": "Filters",
+      "page_name": "custmr",
+      "project_id": 2,
+      "ocr_type": "button",
+      "dom_matched": false,
+      "label_text": "Filters",
+      "external": false,
+      "type": "ocr",
+      "element_id": "9e31ede7-0ac9-439e-8266-6342c6b2aa22",
+      "placeholder": "Filters"
+    }
+  },
+  {
+    "id": "3380a2b2-ade9-44ff-9eb7-387cec773bd5",
+    "document": "Status",
+    "metadata": {
+      "page_name": "custmr",
+      "placeholder": "Status",
+      "element_id": "3380a2b2-ade9-44ff-9eb7-387cec773bd5",
+      "type": "ocr",
+      "external": false,
+      "unique_name": "custmr_status_label_status_info",
+      "label_text": "Status",
+      "project_id": 2,
+      "ocr_type": "label",
+      "intent": "status_info",
+      "dom_matched": false,
+      "get_by_text": "Status"
+    }
+  },
+  {
+    "id": "118830f3-285a-4c99-a251-79069243afdf",
+    "document": "Join Date",
+    "metadata": {
+      "label_text": "Join Date",
+      "placeholder": "Join Date",
+      "element_id": "118830f3-285a-4c99-a251-79069243afdf",
+      "dom_matched": false,
+      "intent": "join_date_info",
+      "external": false,
+      "ocr_type": "label",
+      "get_by_text": "Join Date",
+      "project_id": 2,
+      "unique_name": "custmr_join_date_label_join_date_info",
+      "page_name": "custmr",
+      "type": "ocr"
+    }
+  },
+  {
+    "id": "504636a6-ea85-4a39-9493-89a7852ef6ca",
+    "document": "Actions",
+    "metadata": {
+      "element_id": "504636a6-ea85-4a39-9493-89a7852ef6ca",
+      "project_id": 2,
+      "dom_matched": false,
+      "page_name": "custmr",
+      "external": false,
+      "label_text": "Actions",
+      "type": "ocr",
+      "intent": "actions_info",
+      "ocr_type": "label",
+      "placeholder": "Actions",
+      "get_by_text": "Actions",
+      "unique_name": "custmr_actions_label_actions_info"
+    }
+  },
+  {
+    "id": "f13b0010-c8ed-4309-baa7-f18cae73ce0e",
+    "document": "profile icon",
+    "metadata": {
+      "dom_matched": false,
+      "element_id": "f13b0010-c8ed-4309-baa7-f18cae73ce0e",
+      "intent": "profile_icon_action",
+      "get_by_text": "profile icon",
+      "page_name": "custmr",
+      "project_id": 2,
+      "external": false,
+      "label_text": "profile icon",
+      "type": "ocr",
+      "ocr_type": "iconbutton",
+      "unique_name": "custmr_profile_icon_iconbutton_profile_icon_action",
+      "placeholder": "profile icon"
+    }
+  },
+  {
+    "id": "97941a45-26d4-4106-9bb3-5051f039764e",
+    "document": "notification icon",
+    "metadata": {
+      "project_id": 2,
+      "type": "ocr",
+      "external": false,
+      "placeholder": "notification icon",
+      "unique_name": "custmr_notification_icon_iconbutton_notification_icon_action",
+      "label_text": "notification icon",
+      "intent": "notification_icon_action",
+      "dom_matched": false,
+      "element_id": "97941a45-26d4-4106-9bb3-5051f039764e",
+      "ocr_type": "iconbutton",
+      "page_name": "custmr",
+      "get_by_text": "notification icon"
+    }
+  },
+  {
+    "id": "5149a37c-f061-48df-81d9-d6987d81d349",
+    "document": "search icon",
+    "metadata": {
+      "ocr_type": "iconbutton",
+      "placeholder": "search icon",
+      "label_text": "search icon",
+      "external": false,
+      "type": "ocr",
+      "intent": "search_icon_action",
+      "element_id": "5149a37c-f061-48df-81d9-d6987d81d349",
+      "get_by_text": "search icon",
+      "dom_matched": false,
+      "project_id": 2,
+      "page_name": "custmr",
+      "unique_name": "custmr_search_icon_iconbutton_search_icon_action"
+    }
+  },
+  {
+    "id": "aa42c733-3b5b-4986-a48a-d58089faf47a",
+    "document": "edit icon",
+    "metadata": {
+      "unique_name": "custmr_edit_icon_iconbutton_edit_icon_action",
+      "project_id": 2,
+      "type": "ocr",
+      "external": false,
+      "intent": "edit_icon_action",
+      "placeholder": "edit icon",
+      "dom_matched": false,
+      "page_name": "custmr",
+      "element_id": "aa42c733-3b5b-4986-a48a-d58089faf47a",
+      "ocr_type": "iconbutton",
+      "label_text": "edit icon",
+      "get_by_text": "edit icon"
+    }
+  },
+  {
+    "id": "648b8dd7-34a4-405f-a038-5cfcc77f2ba7",
+    "document": "view icon",
+    "metadata": {
+      "unique_name": "custmr_view_icon_iconbutton_view_icon_action",
+      "element_id": "648b8dd7-34a4-405f-a038-5cfcc77f2ba7",
+      "type": "ocr",
+      "project_id": 2,
+      "intent": "view_icon_action",
+      "dom_matched": false,
+      "placeholder": "view icon",
+      "label_text": "view icon",
+      "page_name": "custmr",
+      "ocr_type": "iconbutton",
+      "external": false,
+      "get_by_text": "view icon"
+    }
+  },
+  {
+    "id": "60163fe1-c405-49ef-8489-19c1f4153e59",
+    "document": "Edit with Lovable",
+    "metadata": {
+      "page_name": "custmr",
+      "ocr_type": "button",
+      "project_id": 2,
+      "external": false,
+      "get_by_text": "Edit with Lovable",
+      "placeholder": "Edit with Lovable",
+      "unique_name": "custmr_edit_with_lovable_button_edit_with_lovable_action",
+      "label_text": "Edit with Lovable",
+      "type": "ocr",
+      "intent": "edit_with_lovable_action",
+      "dom_matched": false,
+      "element_id": "60163fe1-c405-49ef-8489-19c1f4153e59"
     }
   }
 ]

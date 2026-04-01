@@ -11,27 +11,21 @@ PRIORITY ORDER:
 6. If a needed page-object method does not exist, generate real Playwright code instead of `page.some_page.some_missing_method()`
 
 USER STORY:
-Given I navigate to "https://pilot.surepay.ndml.in/merchant-online/#/login"
-And I enter "Hony" in "User Id" field
-And I enter "Vaish@1234" in "Password" field
-And I wait for captcha to be entered manually
-And I click on "Sign In" button
-Then I verify "Transactions" is displayed in Home Page
-When I click on "Generate Payment Link" option
-And I select "Clothes" in "Service id"
-And I click on "GENERATE WEBFORM" button
-Then I verify "Add Form" is displayed
-When I enter "1000" in "Amount" field
-And I enter "manoj" in "Payment For" field
-And I enter "manojmanu3318@gmail.com" in "Email" field
-And I enter "9087678987" in "Mobile" field
-And I enter "Payment" in "Notes" field
-And I click on "Calendar" icon
-And I click "30" in the calendar popup
-And I click on "Generate Link" button
+Given I am on the CRM dashboard on https://bank-buddy-crm-react.lovable.app/
+When I click the "Customers" button,
+And I click the "Add Customer" button,
+And I enter "John Doe" in the Full Name field,
+And I enter "john.doe@example.com" in the Email field,
+And I enter "1234567890" in the Phone Number field,
+And I select "Standard" for Account Type,
+And I enter "123 Main St, Anytown, USA" in the Address field,
+And I enter "Software Engineer" in the Occupation field,
+And I enter "75000" in the Annual Income field,
+And I enter "1000" in the Initial Deposit field,
+And I click the "Add Customer" button,
 
 SITE URL:
-https://pilot.surepay.ndml.in/merchant-online/#/login
+https://bank-buddy-crm-react.lovable.app/
 
 ==================================================
 CORE GENERATION POLICY
@@ -175,7 +169,7 @@ ABSOLUTE RULES
    - Do not output comments like `# Expect successful payment` or `# Invalid name` inside the generated tests
 
 7. **Every test must start with**
-   `page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")`
+   `page.goto("https://bank-buddy-crm-react.lovable.app/")`
 
 8. **Use exact story values**
    - If the story gives a value, use it exactly
@@ -458,11 +452,9 @@ def test_edge_feature(page):
 ==================================================
 PAGE OBJECT METHODS (ALLOWED POM METHODS)
 ==================================================
-# ndml1:
+# bank_add_customer:
 - def _find_frame_for_field(page, label=None, placeholder=None):
 - def _wait_for_captcha(page, label=None, placeholder=None, timeout_ms=None):
-- def _icon_aliases(token):
-- def _icon_tokens(label, intent=None, hints=None):
 - def _click_icon_target(locator):
 - def _click_icon(page, label, intent=None, hints=None):
 - def _try_profile_icon_candidate(page):
@@ -470,110 +462,37 @@ PAGE OBJECT METHODS (ALLOWED POM METHODS)
 - def _select_fast_mode():
 - def _select_by_label(page, label, value):
 - def _click_by_label(page, label):
+- def click_calendar_month_header(page, month_year, container_unique=None):
+- def select_calendar_month(page, month_name, container_unique=None):
+- def select_calendar_date(page, day, container_unique=None):
 - def _enter_value(page, label, value, placeholder=None):
-- def enter_username(page, value):
-- def assert_enter_username(page, expected: str, timeout: int = 6000):
-- def assert_enter_username_visible(page, timeout: int = 6000):
-- def enter_password(page, value):
-- def assert_enter_password(page, expected: str, timeout: int = 6000):
-- def assert_enter_password_visible(page, timeout: int = 6000):
-- def enter_captcha(page, value=None, timeout_ms: int | None = None):
-- def assert_enter_captcha(page, expected: str, timeout: int = 6000):
-- def assert_enter_captcha_visible(page, timeout: int = 6000):
-- def click_sign_in(page):
-- def assert_click_sign_in_visible(page, timeout: int = 6000):
-- def _ci(s):  # case-insensitive canonical
-- def _digits_only(s):
-- def _values_match(actual, expected):
-- def _safe_input_value(locator):
-- def _check_by_label(page, label, checked=True):
-- def _safe_locator_text(locator):
-- def _dismiss_open_dropdowns(page):
-- def _placeholder_variants(label, placeholder=None):
-- def _editable_locator(locator):
-- def _fill_locator(locator, value):
-- def _xpath_literal(text):
-# ndml2:
-- def _find_frame_for_field(page, label=None, placeholder=None):
-- def _wait_for_captcha(page, label=None, placeholder=None, timeout_ms=None):
-- def _icon_aliases(token):
-- def _icon_tokens(label, intent=None, hints=None):
-- def _click_icon_target(locator):
-- def _click_icon(page, label, intent=None, hints=None):
-- def _try_profile_icon_candidate(page):
-- def _select_timeout_ms():
-- def _select_fast_mode():
-- def _select_by_label(page, label, value):
-- def _click_by_label(page, label):
-- def _enter_value(page, label, value, placeholder=None):
-- def click_transactions(page):
-- def assert_click_transactions_visible(page, timeout: int = 6000):
-- def click_reports(page):
-- def assert_click_reports_visible(page, timeout: int = 6000):
-- def click_generate_payment_link(page):
-- def assert_click_generate_payment_link_visible(page, timeout: int = 6000):
-- def select_service_id(page, value):
-- def assert_select_service_id_visible(page, timeout: int = 6000):
-- def click_generate_webform(page):
-- def assert_click_generate_webform_visible(page, timeout: int = 6000):
-- def click_logout(page):
-- def assert_click_logout_visible(page, timeout: int = 6000):
-- def click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_0baf23ec0743d503(page):
-- def assert_click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_0baf23ec0743d503_visible(page, timeout: int = 6000):
-- def click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_7f83228f11a905e8(page):
-- def assert_click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_7f83228f11a905e8_visible(page, timeout: int = 6000):
-- def click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_758c32183c98c1f6(page):
-- def assert_click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_758c32183c98c1f6_visible(page, timeout: int = 6000):
-- def click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_5c90026df3df4520(page):
-- def assert_click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_5c90026df3df4520_visible(page, timeout: int = 6000):
-- def click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_79491bde92b5ef8(page):
-- def assert_click_https_pilot_surepay_ndml_in_surepay_webapp_v2_paycode_79491bde92b5ef8_visible(page, timeout: int = 6000):
-- def _ci(s):  # case-insensitive canonical
-- def _digits_only(s):
-- def _values_match(actual, expected):
-- def _safe_input_value(locator):
-- def _check_by_label(page, label, checked=True):
-- def _safe_locator_text(locator):
-- def _dismiss_open_dropdowns(page):
-- def _placeholder_variants(label, placeholder=None):
-- def _editable_locator(locator):
-- def _fill_locator(locator, value):
-- def _xpath_literal(text):
-# ndml3:
-- def _find_frame_for_field(page, label=None, placeholder=None):
-- def _wait_for_captcha(page, label=None, placeholder=None, timeout_ms=None):
-- def _icon_aliases(token):
-- def _icon_tokens(label, intent=None, hints=None):
-- def _click_icon_target(locator):
-- def _click_icon(page, label, intent=None, hints=None):
-- def _try_profile_icon_candidate(page):
-- def _select_timeout_ms():
-- def _select_fast_mode():
-- def _select_by_label(page, label, value):
-- def _click_by_label(page, label):
-- def _enter_value(page, label, value, placeholder=None):
-- def enter_amount(page, value):
-- def assert_enter_amount(page, expected: str, timeout: int = 6000):
-- def assert_enter_amount_visible(page, timeout: int = 6000):
-- def enter_payment_for(page, value):
-- def assert_enter_payment_for(page, expected: str, timeout: int = 6000):
-- def assert_enter_payment_for_visible(page, timeout: int = 6000):
+- def enter_full_name(page, value):
+- def assert_enter_full_name(page, expected: str, timeout: int = 6000):
+- def assert_enter_full_name_visible(page, timeout: int = 6000):
 - def enter_email(page, value):
 - def assert_enter_email(page, expected: str, timeout: int = 6000):
 - def assert_enter_email_visible(page, timeout: int = 6000):
-- def enter_mobile(page, value):
-- def assert_enter_mobile(page, expected: str, timeout: int = 6000):
-- def assert_enter_mobile_visible(page, timeout: int = 6000):
-- def enter_notes(page, value):
-- def assert_enter_notes(page, expected: str, timeout: int = 6000):
-- def assert_enter_notes_visible(page, timeout: int = 6000):
-- def enter_expiry_date(page, value):
-- def assert_enter_expiry_date(page, expected: str, timeout: int = 6000):
-- def assert_enter_expiry_date_visible(page, timeout: int = 6000):
-- def click_generate_link(page):
-- def assert_click_generate_link_visible(page, timeout: int = 6000):
-- def click_close_icon(page):
-- def assert_click_close_icon_visible(page, timeout: int = 6000):
+- def enter_phone_number(page, value):
+- def assert_enter_phone_number(page, expected: str, timeout: int = 6000):
+- def assert_enter_phone_number_visible(page, timeout: int = 6000):
+- def select_account_type(page, value):
+- def assert_select_account_type_visible(page, timeout: int = 6000):
+- def enter_address(page, value):
+- def assert_enter_address(page, expected: str, timeout: int = 6000):
+- def assert_enter_address_visible(page, timeout: int = 6000):
+- def enter_occupation(page, value):
+- def assert_enter_occupation(page, expected: str, timeout: int = 6000):
+- def assert_enter_occupation_visible(page, timeout: int = 6000):
+- def enter_annual_income(page, value):
+- def assert_enter_annual_income(page, expected: str, timeout: int = 6000):
+- def assert_enter_annual_income_visible(page, timeout: int = 6000):
+- def enter_initial_deposit(page, value):
+- def assert_enter_initial_deposit(page, expected: str, timeout: int = 6000):
+- def assert_enter_initial_deposit_visible(page, timeout: int = 6000):
+- def click_cancel(page):
+- def assert_click_cancel_visible(page, timeout: int = 6000):
+- def click_add_customer(page):
+- def assert_click_add_customer_visible(page, timeout: int = 6000):
 - def _ci(s):  # case-insensitive canonical
 - def _digits_only(s):
 - def _values_match(actual, expected):
@@ -581,30 +500,169 @@ PAGE OBJECT METHODS (ALLOWED POM METHODS)
 - def _check_by_label(page, label, checked=True):
 - def _safe_locator_text(locator):
 - def _dismiss_open_dropdowns(page):
+- def _icon_aliases(token):
+- def _icon_tokens(label, intent=None, hints=None):
 - def _placeholder_variants(label, placeholder=None):
 - def _editable_locator(locator):
 - def _fill_locator(locator, value):
 - def _xpath_literal(text):
+- def _flex_text_pattern(label):
+- def _calendar_scope(page, container_unique=None):
+# bank_customer:
+- def _find_frame_for_field(page, label=None, placeholder=None):
+- def _wait_for_captcha(page, label=None, placeholder=None, timeout_ms=None):
+- def _click_icon_target(locator):
+- def _click_icon(page, label, intent=None, hints=None):
+- def _try_profile_icon_candidate(page):
+- def _select_timeout_ms():
+- def _select_fast_mode():
+- def _select_by_label(page, label, value):
+- def _click_by_label(page, label):
+- def click_calendar_month_header(page, month_year, container_unique=None):
+- def select_calendar_month(page, month_name, container_unique=None):
+- def select_calendar_date(page, day, container_unique=None):
+- def _enter_value(page, label, value, placeholder=None):
+- def click_dashboard(page):
+- def assert_click_dashboard_visible(page, timeout: int = 6000):
+- def click_customers(page):
+- def assert_click_customers_visible(page, timeout: int = 6000):
+- def click_loans(page):
+- def assert_click_loans_visible(page, timeout: int = 6000):
+- def click_transactions(page):
+- def assert_click_transactions_visible(page, timeout: int = 6000):
+- def click_tasks(page):
+- def assert_click_tasks_visible(page, timeout: int = 6000):
+- def click_reports(page):
+- def assert_click_reports_visible(page, timeout: int = 6000):
+- def click_analytics(page):
+- def assert_click_analytics_visible(page, timeout: int = 6000):
+- def click_settings(page):
+- def assert_click_settings_visible(page, timeout: int = 6000):
+- def enter_search_customers_loans_transactions(page, value):
+- def assert_enter_search_customers_loans_transactions(page, expected: str, timeout: int = 6000):
+- def assert_enter_search_customers_loans_transactions_visible(page, timeout: int = 6000):
+- def enter_search_customers(page, value):
+- def assert_enter_search_customers(page, expected: str, timeout: int = 6000):
+- def assert_enter_search_customers_visible(page, timeout: int = 6000):
+- def click_sarah_johnson(page):
+- def assert_click_sarah_johnson_visible(page, timeout: int = 6000):
+- def click_michael_chen(page):
+- def assert_click_michael_chen_visible(page, timeout: int = 6000):
+- def click_emma_davis(page):
+- def assert_click_emma_davis_visible(page, timeout: int = 6000):
+- def click_john_doe(page):
+- def assert_click_john_doe_visible(page, timeout: int = 6000):
+- def click_export(page):
+- def assert_click_export_visible(page, timeout: int = 6000):
+- def click_add_new_customer(page):
+- def assert_click_add_new_customer_visible(page, timeout: int = 6000):
+- def click_filters(page):
+- def assert_click_filters_visible(page, timeout: int = 6000):
+- def click_view_icon(page):
+- def assert_click_view_icon_visible(page, timeout: int = 6000):
+- def click_edit_icon(page):
+- def assert_click_edit_icon_visible(page, timeout: int = 6000):
+- def click_edit_with_lovable(page):
+- def assert_click_edit_with_lovable_visible(page, timeout: int = 6000):
+- def _ci(s):  # case-insensitive canonical
+- def _digits_only(s):
+- def _values_match(actual, expected):
+- def _safe_input_value(locator):
+- def _check_by_label(page, label, checked=True):
+- def _safe_locator_text(locator):
+- def _dismiss_open_dropdowns(page):
+- def _icon_aliases(token):
+- def _icon_tokens(label, intent=None, hints=None):
+- def _placeholder_variants(label, placeholder=None):
+- def _editable_locator(locator):
+- def _fill_locator(locator, value):
+- def _xpath_literal(text):
+- def _flex_text_pattern(label):
+- def _calendar_scope(page, container_unique=None):
+# custmr:
+- def _find_frame_for_field(page, label=None, placeholder=None):
+- def _wait_for_captcha(page, label=None, placeholder=None, timeout_ms=None):
+- def _click_icon_target(locator):
+- def _click_icon(page, label, intent=None, hints=None):
+- def _try_profile_icon_candidate(page):
+- def _select_timeout_ms():
+- def _select_fast_mode():
+- def _select_by_label(page, label, value):
+- def _click_by_label(page, label):
+- def click_calendar_month_header(page, month_year, container_unique=None):
+- def select_calendar_month(page, month_name, container_unique=None):
+- def select_calendar_date(page, day, container_unique=None):
+- def _enter_value(page, label, value, placeholder=None):
+- def click_dashboard(page):
+- def assert_click_dashboard_visible(page, timeout: int = 6000):
+- def click_customers(page):
+- def assert_click_customers_visible(page, timeout: int = 6000):
+- def click_loans(page):
+- def assert_click_loans_visible(page, timeout: int = 6000):
+- def click_transactions(page):
+- def assert_click_transactions_visible(page, timeout: int = 6000):
+- def click_tasks(page):
+- def assert_click_tasks_visible(page, timeout: int = 6000):
+- def click_reports(page):
+- def assert_click_reports_visible(page, timeout: int = 6000):
+- def click_analytics(page):
+- def assert_click_analytics_visible(page, timeout: int = 6000):
+- def click_settings(page):
+- def assert_click_settings_visible(page, timeout: int = 6000):
+- def enter_search_customers_loans_transactions(page, value):
+- def assert_enter_search_customers_loans_transactions(page, expected: str, timeout: int = 6000):
+- def assert_enter_search_customers_loans_transactions_visible(page, timeout: int = 6000):
+- def enter_search_customers(page, value):
+- def assert_enter_search_customers(page, expected: str, timeout: int = 6000):
+- def assert_enter_search_customers_visible(page, timeout: int = 6000):
+- def click_export(page):
+- def assert_click_export_visible(page, timeout: int = 6000):
+- def click_create_customer(page):
+- def assert_click_create_customer_visible(page, timeout: int = 6000):
+- def click_filters(page):
+- def assert_click_filters_visible(page, timeout: int = 6000):
+- def click_profile_icon(page):
+- def assert_click_profile_icon_visible(page, timeout: int = 6000):
+- def click_notification_icon(page):
+- def assert_click_notification_icon_visible(page, timeout: int = 6000):
+- def click_search_icon(page):
+- def assert_click_search_icon_visible(page, timeout: int = 6000):
+- def click_edit_icon(page):
+- def assert_click_edit_icon_visible(page, timeout: int = 6000):
+- def click_view_icon(page):
+- def assert_click_view_icon_visible(page, timeout: int = 6000):
+- def click_edit_with_lovable(page):
+- def assert_click_edit_with_lovable_visible(page, timeout: int = 6000):
+- def _ci(s):  # case-insensitive canonical
+- def _digits_only(s):
+- def _values_match(actual, expected):
+- def _safe_input_value(locator):
+- def _check_by_label(page, label, checked=True):
+- def _safe_locator_text(locator):
+- def _dismiss_open_dropdowns(page):
+- def _icon_aliases(token):
+- def _icon_tokens(label, intent=None, hints=None):
+- def _placeholder_variants(label, placeholder=None):
+- def _editable_locator(locator):
+- def _fill_locator(locator, value):
+- def _xpath_literal(text):
+- def _flex_text_pattern(label):
+- def _calendar_scope(page, container_unique=None):
 
 ==================================================
 EXTRA STORY STEP HINTS
 ==================================================
-    - [main] navigate "https://pilot.surepay.ndml.in/merchant-online/#/login"
-    - [main] enter "Hony"
-    - [main] enter "Vaish@1234"
-    - [main] click "Sign In"
-    - [main] click "Generate Payment Link"
-    - [main] select "Clothes"
-    - [main] click "GENERATE WEBFORM"
+    - [main] click "Customers"
+    - [main] click "Add Customer"
+    - [main] enter "John Doe"
+    - [main] enter "john.doe@example.com"
+    - [main] enter "1234567890"
+    - [main] select "Standard"
+    - [main] enter "123 Main St, Anytown, USA"
+    - [main] enter "Software Engineer"
+    - [main] enter "75000"
     - [main] enter "1000"
-    - [main] enter "manoj"
-    - [main] enter "manojmanu3318@gmail.com"
-    - [main] enter "9087678987"
-    - [main] enter "Payment"
-    - [main] click "Calendar"
-    - [main] switch_window "popup"
-    - [popup] click "30"
-    - [popup] click "Generate Link"
+    - [main] click "Add Customer"
 
 ==================================================
 FINAL GENERATION INSTRUCTIONS

@@ -1,47 +1,42 @@
 def test_positive_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    page.ndml1.enter_username("Hony")
-    page.ndml1.enter_password("Vaish@1234")
-    page.ndml1._wait_for_captcha()
-    page.ndml1.click_sign_in()
-    expect(page.get_by_text("Transactions", exact=True).first).to_be_visible()
-    page.ndml2.click_generate_payment_link()
-    page.ndml2.select_service_id("Clothes")
-    page.ndml2.click_generate_webform()
-    expect(page.get_by_text("Add Form", exact=True).first).to_be_visible()
-    page.ndml3.enter_amount("1000")
-    page.ndml3.enter_payment_for("manoj")
-    page.ndml3.enter_email("manojmanu3318@gmail.com")
-    page.ndml3.enter_mobile("9087678987")
-    page.ndml3.enter_notes("Payment")
-    click_icon(page, "Calendar")
-    click_button(page, "30")
-    page.ndml3.click_generate_link()
+    page.goto("https://bank-buddy-crm-react.lovable.app/")
+    page.bank_customer.click_customers()
+    page.bank_customer.click_add_new_customer()
+    page.bank_add_customer.enter_full_name("John Doe")
+    page.bank_add_customer.enter_email("john.doe@example.com")
+    page.bank_add_customer.enter_phone_number("1234567890")
+    page.bank_add_customer.select_account_type("Standard")
+    page.bank_add_customer.enter_address("123 Main St, Anytown, USA")
+    page.bank_add_customer.enter_occupation("Software Engineer")
+    page.bank_add_customer.enter_annual_income("75000")
+    page.bank_add_customer.enter_initial_deposit("1000")
+    page.bank_add_customer.click_add_customer()
 
 def test_negative_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    page.ndml1.enter_username("InvalidUser")
-    page.ndml1.enter_password("WrongPassword")
-    page.ndml1._wait_for_captcha()
-    page.ndml1.click_sign_in()
-    expect(page.get_by_text("Invalid credentials", exact=True).first).to_be_visible()
+    page.goto("https://bank-buddy-crm-react.lovable.app/")
+    page.bank_customer.click_customers()
+    page.bank_customer.click_add_new_customer()
+    enter_full_name(page, "")  # Invalid: Empty name
+    enter_email(page, "invalid-email")  # Invalid: Incorrect email format
+    enter_phone_number(page, "123")  # Invalid: Too short phone number
+    page.bank_add_customer.select_account_type("Standard")
+    enter_address(page, "")  # Invalid: Empty address
+    enter_occupation(page, "")  # Invalid: Empty occupation
+    enter_annual_income(page, "-1000")  # Invalid: Negative income
+    enter_initial_deposit(page, "-500")  # Invalid: Negative deposit
+    page.bank_add_customer.click_add_customer()
+    # Assuming the form should not submit, and the user remains on the same page
 
 def test_edge_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    page.ndml1.enter_username("Hony")
-    page.ndml1.enter_password("Vaish@1234")
-    page.ndml1._wait_for_captcha()
-    page.ndml1.click_sign_in()
-    expect(page.get_by_text("Transactions", exact=True).first).to_be_visible()
-    page.ndml2.click_generate_payment_link()
-    page.ndml2.select_service_id("Clothes")
-    page.ndml2.click_generate_webform()
-    expect(page.get_by_text("Add Form", exact=True).first).to_be_visible()
-    enter_amount(page, "9999999999")  # Edge case with large amount
-    page.ndml3.enter_payment_for("manoj")
-    page.ndml3.enter_email("manojmanu3318@gmail.com")
-    page.ndml3.enter_mobile("9087678987")
-    page.ndml3.enter_notes("Payment")
-    click_icon(page, "Calendar")
-    click_button(page, "30")
-    page.ndml3.click_generate_link()
+    page.goto("https://bank-buddy-crm-react.lovable.app/")
+    page.bank_customer.click_customers()
+    page.bank_customer.click_add_new_customer()
+    enter_full_name(page, "A" * 255)  # Edge: Maximum length name
+    page.bank_add_customer.enter_email("edge.case@example.com")
+    enter_phone_number(page, "9999999999")  # Edge: Valid but boundary phone number
+    page.bank_add_customer.select_account_type("Standard")
+    enter_address(page, "B" * 255)  # Edge: Maximum length address
+    enter_occupation(page, "C" * 100)  # Edge: Maximum length occupation
+    enter_annual_income(page, "999999999")  # Edge: Large income value
+    enter_initial_deposit(page, "0")  # Edge: Minimum deposit
+    page.bank_add_customer.click_add_customer()

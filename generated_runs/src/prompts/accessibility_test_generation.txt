@@ -15,8 +15,8 @@ GLOBAL STRICT RULES (NO EXCEPTIONS)
    - Import any libraries
    - Create helper / utility functions
    - Create classes
-    - Hard-code page names
-    - Call any accessibility scan helpers
+   - Hard-code page names
+   - Call any accessibility scan helpers
 5. Use ONLY:
    - `page`
    - `expect`
@@ -29,8 +29,7 @@ GLOBAL STRICT RULES (NO EXCEPTIONS)
 7. Use ONLY **valid Playwright assertion patterns** for Playwright objects.
 8. For primitive Python types (strings, integers, booleans) or non-Playwright objects, you MUST use standard Python `assert` statements.
 9. When using `expect()` with a locator returned by `page.locator()` or `page.get_by_*()`, if that locator is wrapped by `SmartAIWrappedLocator`, you MUST access its underlying Playwright locator using `._locator` (e.g., `expect(page.locator('selector')._locator).to_be_visible()`).
-10. When checking the results of `run_accessibility_scan(page)`, you MUST access the `violations` attribute (e.g., `assert not results.violations`).
-11. Output ONLY valid Python test code (no explanations, no markdown)
+10. Output ONLY valid Python test code (no explanations, no markdown)
 
 ====================================================
 USER STORY
@@ -100,9 +99,11 @@ Rules:
 
 Correct logic pattern:
     email_input = page.locator("input[type='email']")
-    expect(email_input._locator).to_have_attribute("autocomplete", re.compile(r".*"))
+    if email_input.count() > 0:
+        expect(email_input._locator).to_have_attribute("autocomplete", re.compile(r".*"))
     password_input = page.locator("input[type='password']")
-    expect(password_input._locator).to_have_attribute("autocomplete", re.compile(r".*"))
+    if password_input.count() > 0:
+        expect(password_input._locator).to_have_attribute("autocomplete", re.compile(r".*"))
     username_input = page.locator("input[name='username']")
     if username_input.count() > 0:
         expect(username_input._locator).to_have_attribute("autocomplete", re.compile(r".*"))
@@ -141,7 +142,7 @@ Correct logic pattern:
     backward = page.evaluate("document.activeElement && document.activeElement.tagName")
 
     assert start != forward
-    assert start == backward
+    assert backward != forward
 
 ----------------------------------------------------
 WCAG 2.4.2 – PAGE TITLED

@@ -1,18 +1,18 @@
 {
   "runs": [
     {
-      "id": "96d16dcd18ae45c588579293fe59f119",
-      "timestamp": "2026-03-27T09:43:43Z",
+      "id": "b5c574f95420479a8c55c77bbf337f49",
+      "timestamp": "2026-04-01T06:20:06Z",
       "total": 1,
-      "duration": 125.82,
+      "duration": 212.8,
       "status_counts": {
         "passed": 1
       },
       "tests": [
         {
-          "name": "TS_001_TC_001_generate_payment_link_process_positive",
+          "name": "TS_002_TC_001_add_new_customer_to_crm_positive",
           "status": "passed",
-          "duration": 125.82,
+          "duration": 212.8,
           "self_healing_actions": 0,
           "feature": "General",
           "error_message": null
@@ -34,13 +34,13 @@
         }
       ],
       "feature_duration": {
-        "General": 125.82
+        "General": 212.8
       },
       "feature_healing_progress": [
         {
           "name": "General",
           "healed_steps": 0,
-          "total_steps": 14,
+          "total_steps": 12,
           "tests": 1
         }
       ],
@@ -50,11 +50,11 @@
     }
   ],
   "tests": {
-    "TS_001_TC_001_generate_payment_link_process_positive": {
-      "name": "TS_001_TC_001_generate_payment_link_process_positive",
+    "TS_002_TC_001_add_new_customer_to_crm_positive": {
+      "name": "TS_002_TC_001_add_new_customer_to_crm_positive",
       "runs": [
         {
-          "timestamp": "2026-03-27T09:43:43Z",
+          "timestamp": "2026-04-01T06:20:06Z",
           "status": "passed"
         }
       ],
@@ -81,9 +81,9 @@
     "General": {
       "name": "General",
       "healed_steps": 0,
-      "total_steps": 14,
+      "total_steps": 12,
       "runs": 1
     }
   },
-  "last_updated": "2026-03-27T09:43:43Z"
+  "last_updated": "2026-04-01T06:20:06Z"
 }
